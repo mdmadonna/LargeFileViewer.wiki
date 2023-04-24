@@ -5,4 +5,4 @@ Future enhancements.
 I am considering these updates when I get some free time.
 
 1. Multithreaded search to speed up searching.
-2. Update capabilities. This is a major architectural changes so mulling this over.
+2. Update capabilities. This is a major architectural change so mulling this over.
